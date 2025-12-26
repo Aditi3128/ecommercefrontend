@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 # Environment
 .env
+
+# Backend folder 
+Backened/
